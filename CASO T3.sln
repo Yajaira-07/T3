@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CASO T3", "CASO T3\CASO T3.csproj", "{B954D76A-5204-4F28-A4FD-261DFF9FF790}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Arreglo", "Arreglo\Arreglo.csproj", "{7D364E19-8B7A-47BB-9A21-D8B0101AFCDB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B954D76A-5204-4F28-A4FD-261DFF9FF790}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B954D76A-5204-4F28-A4FD-261DFF9FF790}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B954D76A-5204-4F28-A4FD-261DFF9FF790}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B954D76A-5204-4F28-A4FD-261DFF9FF790}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7D364E19-8B7A-47BB-9A21-D8B0101AFCDB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D364E19-8B7A-47BB-9A21-D8B0101AFCDB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D364E19-8B7A-47BB-9A21-D8B0101AFCDB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D364E19-8B7A-47BB-9A21-D8B0101AFCDB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D47605B7-2E34-4C41-A329-F425BDFC6480}
+	EndGlobalSection
+EndGlobal

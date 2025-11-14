@@ -1,0 +1,6 @@
+C:\Users\UCLAB810\Desktop\CASO T3\CASO T3\bin\Debug\CASO T3.dll
+C:\Users\UCLAB810\Desktop\CASO T3\CASO T3\bin\Debug\CASO T3.pdb
+C:\Users\UCLAB810\Desktop\CASO T3\CASO T3\obj\Debug\CASO T3.csproj.AssemblyReference.cache
+C:\Users\UCLAB810\Desktop\CASO T3\CASO T3\obj\Debug\CASO T3.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB810\Desktop\CASO T3\CASO T3\obj\Debug\CASO T3.dll
+C:\Users\UCLAB810\Desktop\CASO T3\CASO T3\obj\Debug\CASO T3.pdb
